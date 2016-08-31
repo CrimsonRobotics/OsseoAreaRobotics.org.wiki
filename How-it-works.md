@@ -1,5 +1,3 @@
-# How it works
-
 Data is pulled from a Google Sheets document with each line/row representing a new location/facility/school. The locations contain data stored in the sheet cells, pulled using Google Sheet's Publish to Web and the JSON export URL (not normally shown in Google Sheets, uses this template:
 
 `https://spreadsheets.google.com/feeds/list/` + Spreadsheet ID + `/od6/public/values?alt=json`
